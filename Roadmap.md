@@ -1,5 +1,4 @@
 # Technology and Marketing Roadmap 
-(bijgewerkt 28-12-2017)
 
 | milestone | area | 
 | --- | --- |
