@@ -9,7 +9,8 @@ De core van SST! wordt gebouwd op een zo laag mogelijke 'development stack', waa
 Wij zien security als tweede core-feature.
 
 ## UXD
-Wij zijn ons bewust van de concurrentie, de meerwaarde van SST! zit hem vooral in het gemak, waarmee meerdere accounts kunnen worden beheerd, hetgeen SST waardevol maakt voor 
+Wij zijn ons bewust van de concurrentie, de meerwaarde van SST! zit hem vooral in het gemak, waarmee meerdere accounts kunnen worden beheerd, hetgeen SST waardevol maakt voor social media experts, die voor meerdere klanten hun accounts beheren. Dit betekent dat de UXD (User Experience Design) en Workflow voor SST! ongelooflijk belangrijk zijn.
+Onze derde core feature.
 
 ## Technology and Marketing Roadmap (bijgewerkt 28-12-2017)
 | milestone | area | 
